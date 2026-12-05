@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.10.0
+
+Added an option to fade the buffs.
+
+Added a totem bar toggle under Action Bars.
+
 ## 1.9.5
 
 Updated for patch 12.1.7.
