@@ -18,6 +18,7 @@ Modules\MicroMenu.lua
 Modules\Chat.lua
 Modules\StatusBars.lua
 Modules\RaidManager.lua
+Modules\Buffs.lua
 Modules\BuffsButton.lua
 Modules\DamageMeter.lua
 Modules\ActionBars.lua
