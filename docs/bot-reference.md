@@ -61,7 +61,7 @@ Section "Objective Tracker Options":
 | Fade in PvE | OFF | Also fade the objective tracker inside dungeons/raids/other PvE instances |
 
 Section "Action Bars", one checkbox per bar, all OFF by default. Each fades that bar out of
-combat only. UI labels: "Action bar 1" through "Action bar 8", then "Stance bar", "Pet bar",
+combat only. UI labels: "Action bar 1" through "Action bar 8", then "Stance bar", "Pet bar", "Totem bar",
 and "Possess bar". Tooltip is "Fade <label in lower case> while out of combat."
 
 ## Per-frame behaviour details

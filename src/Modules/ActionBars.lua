@@ -20,6 +20,7 @@ local actionBars = {
 	{ Frame = "MultiBar7", Button = "MultiBar7Button1", Label = "Action bar 8", Id = "Bar8" },
 	{ Frame = "StanceBar", Button = "StanceButton1", Label = "Stance bar", Id = "Stance" },
 	{ Frame = "PetActionBar", Button = "PetActionButton1", Label = "Pet bar", Id = "Pet" },
+	{ Frame = "MultiCastActionBarFrame", Button = "MultiCastActionButton1", Label = "Totem bar", Id = "Totem" },
 	{ Frame = "PossessActionBar", Button = "PossessButton1", Label = "Possess bar", Id = "Possess" },
 }
 local barDefaults = {}

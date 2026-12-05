@@ -160,6 +160,23 @@ fw.describe("MiniFader - fading", function()
 		fw.eq(MultiBarBottomLeft:GetAlpha(), 1, "bottom left bar alpha")
 	end)
 
+	fw.it("fades the totem bar when its checkbox is on", function()
+		local context = harness.Load("MiniFader")
+
+		_G.MiniFaderDB = { Options = { ActionBars = { Totem = true } } }
+
+		-- only WoW Forever builds the totem bar, so the mock has none of its own
+		CreateFrame("Frame", "MultiCastActionBarFrame", UIParent)
+
+		harness.Login(context)
+
+		fw.eq(MultiCastActionBarFrame:GetAlpha(), 0, "totem bar alpha")
+
+		EnterCombat()
+
+		fw.eq(MultiCastActionBarFrame:GetAlpha(), 1, "totem bar alpha in combat")
+	end)
+
 	fw.it("fades only the action bars that are switched on", function()
 		LoginWith({}, { ActionBars = { Bar2 = true, Bar4 = false } })
 
