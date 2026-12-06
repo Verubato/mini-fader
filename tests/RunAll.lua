@@ -13,7 +13,6 @@ io.write("======================================\n")
 local testFiles = {
 	"tests/TestSmoke.lua",
 	"tests/TestFading.lua",
-	"tests/TestBuffs.lua",
 }
 
 local loadErrors = {}

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.10.1
+
+Removed the option to fade the buffs, as it caused errors with Blizzard's aura buttons.
+
 ## 1.10.0
 
 Added an option to fade the buffs.

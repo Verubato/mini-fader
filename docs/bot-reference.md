@@ -4,7 +4,7 @@
 
 MiniFader hides (fades out) selected pieces of the default Blizzard UI and fades them back
 in when you mouse over them, for a cleaner, minimal UI. Supported frames: bags bar, micro
-menu, objective/quest tracker, raid manager flyout, XP and reputation bars, the buffs, the
+menu, objective/quest tracker, raid manager flyout, XP and reputation bars, the
 buffs collapse/expand arrow, chat tabs/buttons/background, Blizzard's damage meter windows, the
 action bars, and the player frame. The action bars only fade while out of combat, and the
 player frame only while out of combat and outside instances.
@@ -49,7 +49,6 @@ Section "Main" (all checkboxes):
 | Chat | OFF | Chat tabs, side buttons, background, social button | "Fade the chat tabs." |
 | XP and Reputation | ON | XP/reputation status bars | "Fade the XP and Reputation bars." |
 | Raid manager | ON | CompactRaidFrameManager flyout on the left screen edge | "Fade the raid manager flyout (left of screen flyout menu)." |
-| Buffs | OFF | The player's buffs at the top right (debuffs stay visible) | "Fade the buffs at the top right of the screen." |
 | Buffs button | OFF | The collapse/expand arrow next to buffs | "Fade the collapse/expand buffs arrow button." |
 | Damage meter | OFF | Blizzard damage meter windows | "Fade the Blizzard damage meter." |
 | Player frame | OFF | The player's health/power frame, out of combat and outside instances only | "Fade the player's health and power bars while out of combat and outside instances." |
@@ -73,10 +72,6 @@ and "Possess bar". Tooltip is "Fade <label in lower case> while out of combat."
   stays visible in dungeons and raids. Re-evaluated on every loading screen.
 - Damage meter: fades Blizzard's damage meter session windows, and only while NOT in an
   instance; inside instances the meter stays visible regardless of the setting.
-- Buffs (since 1.10.0): fades the buff icons and brings them back when any buff icon or
-  the collapse/expand arrow is hovered. Debuffs never fade. It fades out of combat and in
-  combat alike. On a client that puts debuffs inside the buff frame the option does
-  nothing, so the debuffs are never hidden.
 - Buffs button: the arrow also fades in when hovering anywhere over the buff frame, not
   just the arrow itself.
 - Chat: hides the chat tab, the window border/background textures and Blizzard's
