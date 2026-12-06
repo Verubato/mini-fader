@@ -13,7 +13,7 @@ player frame only while out of combat and outside instances.
 
 | Item | Value |
 |---|---|
-| Version | 1.10.0 |
+| Version | 1.10.1 |
 | Interface versions (.toc) | 120107, 120105, 120100, 16001 (retail Midnight 12.1 and Classic Beta 1.60) |
 | Saved variables | MiniFaderDB, account wide (settings shared across characters) |
 | Slash commands | /fade, /minifade, /minifader, /mfade, /mfader (all open the settings panel) |
